@@ -1,0 +1,22 @@
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*~
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
